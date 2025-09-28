@@ -1,0 +1,31 @@
+[
+  {
+    "colHeader": [
+      "contig",
+      "sample",
+      "chr",
+      "start",
+      "end",
+      "category",
+      "length",
+      "strand",
+      "CDS length",
+      "exon number",
+      "gene"
+    ]
+  },
+  {"contig":"k8587","sample":"BGPH047","chr":"chr4","start":"-","end":"188507468","category":"right","length":"1089","strand":"-","CDS length":"310","exon number":"5","gene":"NA"},
+  {"contig":"k5960","sample":"LSPL026","chr":"chr4","start":"188506269","end":"188506271","category":"both","length":"1311","strand":"-","CDS length":"400","exon number":"5","gene":"NA"},
+  {"contig":"k4065","sample":"AAGC022065D","chr":"chr19","start":"-","end":"8896565","category":"right","length":"2642","strand":"-","CDS length":"413","exon number":"4","gene":"MUC16"},
+  {"contig":"k9581","sample":"BGPL244","chr":"chr12","start":"42119164","end":"-","category":"left","length":"3814","strand":"+","CDS length":"543","exon number":"3","gene":"GXYLT1"},
+  {"contig":"k7280","sample":"LSPL051","chr":"chr12","start":"42119107","end":"-","category":"left","length":"3957","strand":"+","CDS length":"543","exon number":"3","gene":"GXYLT1"},
+  {"contig":"k6223","sample":"LSPH006","chr":"chr21","start":"13824590","end":"-","category":"left","length":"3818","strand":"+","CDS length":"543","exon number":"3","gene":"NA"},
+  {"contig":"k4822","sample":"BGPL112","chr":"chr9","start":"64485808","end":"-","category":"left","length":"1983","strand":"-","CDS length":"543","exon number":"3","gene":"NA"},
+  {"contig":"k2840","sample":"LSPL058","chr":"chr21","start":"13824686","end":"-","category":"left","length":"4583","strand":"-","CDS length":"543","exon number":"3","gene":"NA"},
+  {"contig":"k2449","sample":"AAGC022066D","chr":"chr9","start":"-","end":"63755322","category":"right","length":"4372","strand":"-","CDS length":"543","exon number":"3","gene":"NA"},
+  {"contig":"k2325","sample":"LSPL005","chr":"chr9","start":"-","end":"66030446","category":"right","length":"3626","strand":"+","CDS length":"543","exon number":"3","gene":"NA"},
+  {"contig":"k22876","sample":"BGPL023","chr":"chr19","start":"-","end":"8896424","category":"right","length":"2191","strand":"-","CDS length":"309","exon number":"3","gene":"MUC16"},
+  {"contig":"k2212","sample":"LSPL048","chr":"chr9","start":"40345867","end":"-","category":"left","length":"2749","strand":"-","CDS length":"543","exon number":"3","gene":"NA"},
+  {"contig":"k10209","sample":"AAGC022059D","chr":"chr9","start":"-","end":"63755489","category":"right","length":"4572","strand":"-","CDS length":"543","exon number":"3","gene":"NA"},
+  {"contig":"k8314","sample":"BGPH197","chr":"chr7","start":"142492187","end":"-","category":"left","length":"884","strand":"+","CDS length":"532","exon number":"2","gene":"NA"}
+]

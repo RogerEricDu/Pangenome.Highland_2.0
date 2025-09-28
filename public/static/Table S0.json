@@ -1,0 +1,2365 @@
+[
+  {
+    "tableName": "Information of the samples for sequencing in Pangenome.Highland",
+    "colHeader": [
+      "sampleName",
+      "rawDepth",
+      "Mapped(%)",
+      "Gender",
+      "Region",
+      "Latitude",
+      "Longitude"
+    ]
+  },
+
+    {
+      "sampleName": "BGPH457",
+      "rawDepth": "33.12439457",
+      "Mapped(%)": "99.85664403",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH482",
+      "rawDepth": "28.91281123",
+      "Mapped(%)": "99.52754647",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH485",
+      "rawDepth": "29.08266629",
+      "Mapped(%)": "99.68991743",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH491",
+      "rawDepth": "29.03883406",
+      "Mapped(%)": "99.60475422",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH492",
+      "rawDepth": "30.93047278",
+      "Mapped(%)": "99.81701936",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH493",
+      "rawDepth": "34.76591622",
+      "Mapped(%)": "99.61173333",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH495",
+      "rawDepth": "29.40218722",
+      "Mapped(%)": "99.6680743",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH496",
+      "rawDepth": "28.53970749",
+      "Mapped(%)": "99.84199934",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH504",
+      "rawDepth": "29.1292269",
+      "Mapped(%)": "99.47401426",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH508",
+      "rawDepth": "32.17959886",
+      "Mapped(%)": "99.85372461",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH510",
+      "rawDepth": "31.91021971",
+      "Mapped(%)": "99.84669427",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL023",
+      "rawDepth": "30.68793359",
+      "Mapped(%)": "99.35910057",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL030",
+      "rawDepth": "32.82584355",
+      "Mapped(%)": "99.85786803",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL032",
+      "rawDepth": "31.73249808",
+      "Mapped(%)": "99.86614949",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL043",
+      "rawDepth": "31.7659257",
+      "Mapped(%)": "99.8534964",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL069",
+      "rawDepth": "29.05740479",
+      "Mapped(%)": "99.36687936",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL074",
+      "rawDepth": "36.95739408",
+      "Mapped(%)": "99.85051065",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL076",
+      "rawDepth": "33.44255664",
+      "Mapped(%)": "99.84861751",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL081",
+      "rawDepth": "29.68643402",
+      "Mapped(%)": "99.72704621",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL082",
+      "rawDepth": "31.38856534",
+      "Mapped(%)": "99.85659543",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL089",
+      "rawDepth": "28.7759257",
+      "Mapped(%)": "99.53845969",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL093",
+      "rawDepth": "28.89986635",
+      "Mapped(%)": "99.76374933",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL097",
+      "rawDepth": "35.03876606",
+      "Mapped(%)": "99.85983753",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL112",
+      "rawDepth": "33.20654804",
+      "Mapped(%)": "99.67066901",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL116",
+      "rawDepth": "29.05430962",
+      "Mapped(%)": "99.84845361",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL122",
+      "rawDepth": "29.10989011",
+      "Mapped(%)": "99.82419641",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL127",
+      "rawDepth": "28.59139865",
+      "Mapped(%)": "99.83871083",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL128",
+      "rawDepth": "29.80860549",
+      "Mapped(%)": "99.43479953",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL136",
+      "rawDepth": "31.28722315",
+      "Mapped(%)": "99.65396863",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL145",
+      "rawDepth": "29.13324649",
+      "Mapped(%)": "99.84035829",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL157",
+      "rawDepth": "36.43504564",
+      "Mapped(%)": "99.86147351",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL159",
+      "rawDepth": "32.37701101",
+      "Mapped(%)": "99.8340505",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL161",
+      "rawDepth": "28.54202177",
+      "Mapped(%)": "99.27391791",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL174",
+      "rawDepth": "36.48354094",
+      "Mapped(%)": "99.74040524",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL196",
+      "rawDepth": "29.50289989",
+      "Mapped(%)": "99.84999466",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL236",
+      "rawDepth": "35.40511952",
+      "Mapped(%)": "99.60778631",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL244",
+      "rawDepth": "30.13253044",
+      "Mapped(%)": "99.81664452",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL266",
+      "rawDepth": "29.27464389",
+      "Mapped(%)": "99.58593269",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL276",
+      "rawDepth": "37.31946417",
+      "Mapped(%)": "99.81681493",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL301",
+      "rawDepth": "29.26867538",
+      "Mapped(%)": "99.80878203",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL306",
+      "rawDepth": "29.43386118",
+      "Mapped(%)": "99.57041087",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL315",
+      "rawDepth": "32.22689384",
+      "Mapped(%)": "99.63588037",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL326",
+      "rawDepth": "33.87268113",
+      "Mapped(%)": "99.76686223",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL328",
+      "rawDepth": "29.43499918",
+      "Mapped(%)": "99.45522222",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL329",
+      "rawDepth": "31.81377791",
+      "Mapped(%)": "99.85084899",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL331",
+      "rawDepth": "30.07100226",
+      "Mapped(%)": "99.61903428",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL343",
+      "rawDepth": "29.05829131",
+      "Mapped(%)": "99.67044084",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL346",
+      "rawDepth": "28.36179611",
+      "Mapped(%)": "99.65136071",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL357",
+      "rawDepth": "29.24542696",
+      "Mapped(%)": "99.50713306",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL362",
+      "rawDepth": "29.54455836",
+      "Mapped(%)": "99.80008919",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL370",
+      "rawDepth": "29.36686464",
+      "Mapped(%)": "99.83740006",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL379",
+      "rawDepth": "32.18684599",
+      "Mapped(%)": "99.85747606",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL396",
+      "rawDepth": "29.02159601",
+      "Mapped(%)": "99.61216522",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL398",
+      "rawDepth": "34.81798261",
+      "Mapped(%)": "99.76597339",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL416",
+      "rawDepth": "30.85249123",
+      "Mapped(%)": "99.76897613",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL418",
+      "rawDepth": "30.19631184",
+      "Mapped(%)": "99.81463542",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL440",
+      "rawDepth": "29.21598926",
+      "Mapped(%)": "99.84794142",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL458",
+      "rawDepth": "29.12473189",
+      "Mapped(%)": "99.82991575",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL465",
+      "rawDepth": "37.41741028",
+      "Mapped(%)": "99.77805726",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL475",
+      "rawDepth": "32.87674926",
+      "Mapped(%)": "99.68132289",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL476",
+      "rawDepth": "33.58851719",
+      "Mapped(%)": "99.78729425",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL479",
+      "rawDepth": "30.33993165",
+      "Mapped(%)": "99.62262193",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL483",
+      "rawDepth": "29.31788286",
+      "Mapped(%)": "99.82794817",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL488",
+      "rawDepth": "33.84400911",
+      "Mapped(%)": "99.80517882",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL490",
+      "rawDepth": "33.75995264",
+      "Mapped(%)": "99.37309087",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL500",
+      "rawDepth": "29.12016545",
+      "Mapped(%)": "99.70373513",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPL502",
+      "rawDepth": "28.84205763",
+      "Mapped(%)": "99.73732801",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH013",
+      "rawDepth": "37.54216118",
+      "Mapped(%)": "99.6979877",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH025",
+      "rawDepth": "32.32664353",
+      "Mapped(%)": "99.77482567",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH033",
+      "rawDepth": "29.58029659",
+      "Mapped(%)": "99.68936977",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH047",
+      "rawDepth": "29.55301172",
+      "Mapped(%)": "99.72416105",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH056",
+      "rawDepth": "33.86675099",
+      "Mapped(%)": "99.7506804",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH058",
+      "rawDepth": "30.17726964",
+      "Mapped(%)": "99.80350605",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH066",
+      "rawDepth": "36.47040108",
+      "Mapped(%)": "99.73169019",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH075",
+      "rawDepth": "29.17351413",
+      "Mapped(%)": "99.80161716",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH091",
+      "rawDepth": "34.90965679",
+      "Mapped(%)": "99.78913772",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH096",
+      "rawDepth": "31.96188151",
+      "Mapped(%)": "99.61194341",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH102",
+      "rawDepth": "32.8225754",
+      "Mapped(%)": "99.71784243",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH108",
+      "rawDepth": "32.7304849",
+      "Mapped(%)": "99.57182369",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH118",
+      "rawDepth": "30.2107871",
+      "Mapped(%)": "99.51162299",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH120",
+      "rawDepth": "35.56634554",
+      "Mapped(%)": "99.81643064",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH123",
+      "rawDepth": "29.86009488",
+      "Mapped(%)": "99.70405814",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH140",
+      "rawDepth": "30.00495271",
+      "Mapped(%)": "99.59817858",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH144",
+      "rawDepth": "31.4605711",
+      "Mapped(%)": "99.7892301",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH147",
+      "rawDepth": "30.21986397",
+      "Mapped(%)": "99.65560534",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH160",
+      "rawDepth": "28.6517677",
+      "Mapped(%)": "99.71045148",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH170",
+      "rawDepth": "31.71107203",
+      "Mapped(%)": "99.69628154",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH175",
+      "rawDepth": "31.58078366",
+      "Mapped(%)": "99.79457884",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH176",
+      "rawDepth": "30.13683726",
+      "Mapped(%)": "99.7750335",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH180",
+      "rawDepth": "28.79032548",
+      "Mapped(%)": "99.72191443",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH182",
+      "rawDepth": "39.78808812",
+      "Mapped(%)": "99.74023003",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH191",
+      "rawDepth": "32.58849567",
+      "Mapped(%)": "99.48264368",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH197",
+      "rawDepth": "28.35089522",
+      "Mapped(%)": "99.75270765",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH217",
+      "rawDepth": "28.80022995",
+      "Mapped(%)": "99.67296366",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH224",
+      "rawDepth": "31.96037864",
+      "Mapped(%)": "99.74328295",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH233",
+      "rawDepth": "30.59746709",
+      "Mapped(%)": "99.84664464",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH248",
+      "rawDepth": "31.8689072",
+      "Mapped(%)": "99.79007684",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH255",
+      "rawDepth": "30.03129679",
+      "Mapped(%)": "99.79441425",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH268",
+      "rawDepth": "36.22915136",
+      "Mapped(%)": "99.63707204",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH269",
+      "rawDepth": "29.6356226",
+      "Mapped(%)": "99.84575114",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH279",
+      "rawDepth": "32.32501963",
+      "Mapped(%)": "99.72822621",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH281",
+      "rawDepth": "31.92448324",
+      "Mapped(%)": "99.78912273",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH292",
+      "rawDepth": "29.76963139",
+      "Mapped(%)": "99.81513774",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH302",
+      "rawDepth": "29.19303534",
+      "Mapped(%)": "99.77497154",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH309",
+      "rawDepth": "34.0705566",
+      "Mapped(%)": "99.66278421",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH330",
+      "rawDepth": "32.93511627",
+      "Mapped(%)": "99.63940695",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH336",
+      "rawDepth": "29.25877818",
+      "Mapped(%)": "99.86081066",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH338",
+      "rawDepth": "29.35435681",
+      "Mapped(%)": "99.64762966",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH347",
+      "rawDepth": "31.90882607",
+      "Mapped(%)": "99.80675337",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH356",
+      "rawDepth": "28.46272071",
+      "Mapped(%)": "99.85787687",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH358",
+      "rawDepth": "28.63937577",
+      "Mapped(%)": "99.84727276",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH361",
+      "rawDepth": "37.59620296",
+      "Mapped(%)": "99.58941573",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH369",
+      "rawDepth": "29.40559269",
+      "Mapped(%)": "99.85154879",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH381",
+      "rawDepth": "29.63796459",
+      "Mapped(%)": "99.48681564",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH390",
+      "rawDepth": "28.50464027",
+      "Mapped(%)": "99.84899443",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH391",
+      "rawDepth": "29.58552869",
+      "Mapped(%)": "99.79364722",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH400",
+      "rawDepth": "31.00871801",
+      "Mapped(%)": "99.81098721",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH405",
+      "rawDepth": "34.93178223",
+      "Mapped(%)": "99.82566946",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH408",
+      "rawDepth": "33.52744458",
+      "Mapped(%)": "99.54327342",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH439",
+      "rawDepth": "32.47137411",
+      "Mapped(%)": "99.66877065",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH442",
+      "rawDepth": "30.77751405",
+      "Mapped(%)": "99.77379665",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH445",
+      "rawDepth": "38.97722541",
+      "Mapped(%)": "99.74529917",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH446",
+      "rawDepth": "29.11071054",
+      "Mapped(%)": "99.68044927",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH449",
+      "rawDepth": "32.57717779",
+      "Mapped(%)": "99.37999483",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH450",
+      "rawDepth": "30.17766997",
+      "Mapped(%)": "99.71326363",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH453",
+      "rawDepth": "36.50863053",
+      "Mapped(%)": "99.79295657",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "BGPH456",
+      "rawDepth": "28.76085522",
+      "Mapped(%)": "99.86605098",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH001",
+      "rawDepth": "31.93897876",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH002",
+      "rawDepth": "32.15253775",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH003",
+      "rawDepth": "32.36163647",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH004",
+      "rawDepth": "29.48620395",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH005",
+      "rawDepth": "29.51631429",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH006",
+      "rawDepth": "29.30621552",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH007",
+      "rawDepth": "30.32864507",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH008",
+      "rawDepth": "28.84767504",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH009",
+      "rawDepth": "32.43196566",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH010",
+      "rawDepth": "32.55592768",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH011",
+      "rawDepth": "28.86682975",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH012",
+      "rawDepth": "32.12249229",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH013",
+      "rawDepth": "30.28834419",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH014",
+      "rawDepth": "30.89998565",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH015",
+      "rawDepth": "32.20488232",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH016",
+      "rawDepth": "31.0767979",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH017",
+      "rawDepth": "30.05413751",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH018",
+      "rawDepth": "32.01618586",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH019",
+      "rawDepth": "28.67316351",
+      "Mapped(%)": "N",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH020",
+      "rawDepth": "30.16458263",
+      "Mapped(%)": "N",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH021",
+      "rawDepth": "32.42752375",
+      "Mapped(%)": "99.76938307",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH022",
+      "rawDepth": "29.78693213",
+      "Mapped(%)": "99.71816024",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH023",
+      "rawDepth": "31.80406203",
+      "Mapped(%)": "99.77764357",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH025",
+      "rawDepth": "33.3358364",
+      "Mapped(%)": "99.72167275",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH026",
+      "rawDepth": "31.54982401",
+      "Mapped(%)": "99.64866277",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH027",
+      "rawDepth": "29.94299532",
+      "Mapped(%)": "99.70413262",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH028",
+      "rawDepth": "31.18057007",
+      "Mapped(%)": "99.81377067",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH029",
+      "rawDepth": "30.42055474",
+      "Mapped(%)": "99.71270823",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH030",
+      "rawDepth": "32.84733443",
+      "Mapped(%)": "99.70014426",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH031",
+      "rawDepth": "29.63568481",
+      "Mapped(%)": "99.69167542",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH032",
+      "rawDepth": "35.96007263",
+      "Mapped(%)": "99.78810081",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH033",
+      "rawDepth": "28.79203805",
+      "Mapped(%)": "99.21922125",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH035",
+      "rawDepth": "30.0812713",
+      "Mapped(%)": "99.76214904",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH036",
+      "rawDepth": "31.41726585",
+      "Mapped(%)": "99.67820979",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH037",
+      "rawDepth": "31.17087793",
+      "Mapped(%)": "99.74926027",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH038",
+      "rawDepth": "33.68614903",
+      "Mapped(%)": "99.70957104",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH039",
+      "rawDepth": "32.4524046",
+      "Mapped(%)": "99.70306058",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH040",
+      "rawDepth": "29.53485644",
+      "Mapped(%)": "99.7570166",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH041",
+      "rawDepth": "33.8705879",
+      "Mapped(%)": "99.69634395",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPH042",
+      "rawDepth": "37.91152579",
+      "Mapped(%)": "99.77138661",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL001",
+      "rawDepth": "31.49395367",
+      "Mapped(%)": "99.92079431",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL002",
+      "rawDepth": "30.07447964",
+      "Mapped(%)": "99.80826966",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL003",
+      "rawDepth": "32.64635323",
+      "Mapped(%)": "99.88229801",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL004",
+      "rawDepth": "29.82549921",
+      "Mapped(%)": "99.87711325",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL005",
+      "rawDepth": "29.34870984",
+      "Mapped(%)": "99.90855964",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL006",
+      "rawDepth": "30.31562654",
+      "Mapped(%)": "99.81045362",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL007",
+      "rawDepth": "35.42824526",
+      "Mapped(%)": "99.89041569",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL008",
+      "rawDepth": "29.16118491",
+      "Mapped(%)": "99.85640733",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL009",
+      "rawDepth": "30.39125349",
+      "Mapped(%)": "99.89663424",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL010",
+      "rawDepth": "34.58621358",
+      "Mapped(%)": "99.91768098",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL011",
+      "rawDepth": "32.60970949",
+      "Mapped(%)": "99.84804588",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL012",
+      "rawDepth": "32.37269837",
+      "Mapped(%)": "99.9224411",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL014",
+      "rawDepth": "28.64282001",
+      "Mapped(%)": "99.8422616",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL015",
+      "rawDepth": "30.35872867",
+      "Mapped(%)": "99.9163402",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL016",
+      "rawDepth": "36.0794728",
+      "Mapped(%)": "99.91812967",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL017",
+      "rawDepth": "35.5871882",
+      "Mapped(%)": "99.91386907",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL019",
+      "rawDepth": "41.92625993",
+      "Mapped(%)": "99.88806624",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL020",
+      "rawDepth": "30.02689829",
+      "Mapped(%)": "99.83540616",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL022",
+      "rawDepth": "28.97754234",
+      "Mapped(%)": "99.85356299",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL023",
+      "rawDepth": "31.20106367",
+      "Mapped(%)": "99.90653216",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL024",
+      "rawDepth": "34.661299",
+      "Mapped(%)": "99.90054583",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL025",
+      "rawDepth": "29.37650571",
+      "Mapped(%)": "99.88332547",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL026",
+      "rawDepth": "35.16391545",
+      "Mapped(%)": "99.88066635",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL027",
+      "rawDepth": "29.89193388",
+      "Mapped(%)": "99.78160652",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL028",
+      "rawDepth": "32.55272721",
+      "Mapped(%)": "99.79112142",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL029",
+      "rawDepth": "30.79595202",
+      "Mapped(%)": "99.77139198",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL030",
+      "rawDepth": "32.96039522",
+      "Mapped(%)": "99.88195703",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL032",
+      "rawDepth": "29.34233566",
+      "Mapped(%)": "99.52005293",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL033",
+      "rawDepth": "28.68333865",
+      "Mapped(%)": "99.91915003",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL034",
+      "rawDepth": "27.9324339",
+      "Mapped(%)": "99.83987779",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL035",
+      "rawDepth": "32.62227343",
+      "Mapped(%)": "99.91665503",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL036",
+      "rawDepth": "31.79898033",
+      "Mapped(%)": "99.88470408",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL037",
+      "rawDepth": "28.49702013",
+      "Mapped(%)": "99.78998482",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL038",
+      "rawDepth": "33.56495546",
+      "Mapped(%)": "99.92385929",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL039",
+      "rawDepth": "34.22320919",
+      "Mapped(%)": "99.83409392",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL041",
+      "rawDepth": "37.58749618",
+      "Mapped(%)": "99.85207699",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL042",
+      "rawDepth": "29.23775226",
+      "Mapped(%)": "99.91797981",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL043",
+      "rawDepth": "32.83814215",
+      "Mapped(%)": "99.88968298",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL044",
+      "rawDepth": "37.86773852",
+      "Mapped(%)": "99.91291378",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL045",
+      "rawDepth": "35.62219389",
+      "Mapped(%)": "99.76300428",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL046",
+      "rawDepth": "33.54923337",
+      "Mapped(%)": "99.92517285",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL047",
+      "rawDepth": "28.85919682",
+      "Mapped(%)": "99.60940401",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL048",
+      "rawDepth": "32.84762623",
+      "Mapped(%)": "99.91020197",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL049",
+      "rawDepth": "33.72658035",
+      "Mapped(%)": "99.77517177",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL050",
+      "rawDepth": "34.09166528",
+      "Mapped(%)": "99.86967469",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL051",
+      "rawDepth": "30.66026603",
+      "Mapped(%)": "99.89989401",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL052",
+      "rawDepth": "35.35398986",
+      "Mapped(%)": "99.76303551",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL053",
+      "rawDepth": "35.16139911",
+      "Mapped(%)": "99.78254238",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL054",
+      "rawDepth": "32.86893705",
+      "Mapped(%)": "99.83913621",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL055",
+      "rawDepth": "31.86423164",
+      "Mapped(%)": "99.87987581",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL056",
+      "rawDepth": "33.59079222",
+      "Mapped(%)": "99.79359806",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL057",
+      "rawDepth": "33.02752385",
+      "Mapped(%)": "99.89771672",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL058",
+      "rawDepth": "35.98738938",
+      "Mapped(%)": "99.92166486",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL059",
+      "rawDepth": "33.42922441",
+      "Mapped(%)": "99.89086186",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL060",
+      "rawDepth": "28.82094072",
+      "Mapped(%)": "99.88977",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "LSPL061",
+      "rawDepth": "32.39867972",
+      "Mapped(%)": "99.88461041",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022072D",
+      "rawDepth": "39.13",
+      "Mapped(%)": "96.94",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "28.36",
+      "Longitude": "87.77"
+    },
+    {
+      "sampleName": "AAGC022073D",
+      "rawDepth": "39.59",
+      "Mapped(%)": "93.19",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "28.36",
+      "Longitude": "87.77"
+    },
+    {
+      "sampleName": "AAGC022074D",
+      "rawDepth": "38.83",
+      "Mapped(%)": "93.96",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "28.36",
+      "Longitude": "87.77"
+    },
+    {
+      "sampleName": "AAGC022075D",
+      "rawDepth": "38.96",
+      "Mapped(%)": "91.84",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "28.36",
+      "Longitude": "87.77"
+    },
+    {
+      "sampleName": "AAGC022076D",
+      "rawDepth": "38.94",
+      "Mapped(%)": "93.44",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "28.36",
+      "Longitude": "87.77"
+    },
+    {
+      "sampleName": "AAGC022051D",
+      "rawDepth": "37.13",
+      "Mapped(%)": "97.76",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022052D",
+      "rawDepth": "39.02",
+      "Mapped(%)": "99.05",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022053D",
+      "rawDepth": "39.78",
+      "Mapped(%)": "98.96",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022054D",
+      "rawDepth": "39.28",
+      "Mapped(%)": "99.47",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022055D",
+      "rawDepth": "30.19",
+      "Mapped(%)": "99.12",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022056D",
+      "rawDepth": "34.98",
+      "Mapped(%)": "99.82",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022057D",
+      "rawDepth": "35.72",
+      "Mapped(%)": "99.24",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022058D",
+      "rawDepth": "35.35",
+      "Mapped(%)": "99.73",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022059D",
+      "rawDepth": "31.61",
+      "Mapped(%)": "99.85",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022060D",
+      "rawDepth": "30.5",
+      "Mapped(%)": "99.75",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022061D",
+      "rawDepth": "36.31",
+      "Mapped(%)": "99.83",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022062D",
+      "rawDepth": "33.13",
+      "Mapped(%)": "99.86",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022063D",
+      "rawDepth": "35.92",
+      "Mapped(%)": "99.86",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022064D",
+      "rawDepth": "40.46",
+      "Mapped(%)": "99.87",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022065D",
+      "rawDepth": "40.13",
+      "Mapped(%)": "99.86",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022066D",
+      "rawDepth": "37.97",
+      "Mapped(%)": "99.84",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022067D",
+      "rawDepth": "37.37",
+      "Mapped(%)": "98.7",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022068D",
+      "rawDepth": "38.9",
+      "Mapped(%)": "98.85",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022069D",
+      "rawDepth": "39.05",
+      "Mapped(%)": "98.82",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022070D",
+      "rawDepth": "39.25",
+      "Mapped(%)": "98.9",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022071D",
+      "rawDepth": "39.53",
+      "Mapped(%)": "98.91",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022077D",
+      "rawDepth": "38.49",
+      "Mapped(%)": "89.67",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022078D",
+      "rawDepth": "38.89",
+      "Mapped(%)": "98.09",
+      "Gender": "M",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022079D",
+      "rawDepth": "38.65",
+      "Mapped(%)": "96.35",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022080D",
+      "rawDepth": "38.97",
+      "Mapped(%)": "96.16",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022107D",
+      "rawDepth": "35.37",
+      "Mapped(%)": "95.28",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022108D",
+      "rawDepth": "40.79",
+      "Mapped(%)": "98.23",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022109D",
+      "rawDepth": "41.4",
+      "Mapped(%)": "98.54",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022110D",
+      "rawDepth": "41.45",
+      "Mapped(%)": "98.65",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022111D",
+      "rawDepth": "39.29",
+      "Mapped(%)": "97.79",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022112D",
+      "rawDepth": "40.7",
+      "Mapped(%)": "98.32",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022113D",
+      "rawDepth": "41.76",
+      "Mapped(%)": "96.49",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    },
+    {
+      "sampleName": "AAGC022114D",
+      "rawDepth": "41.43",
+      "Mapped(%)": "97.99",
+      "Gender": "F",
+      "Region": "EastAsia",
+      "Latitude": "29.65",
+      "Longitude": "91.178"
+    }
+  ]
+
